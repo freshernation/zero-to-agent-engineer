@@ -3,3 +3,8 @@ width = 7
 height = 3
 area = width + height
 print("Area:", area)
+
+width = 7
+height = 3
+area = width * height
+print("Area:", area)
